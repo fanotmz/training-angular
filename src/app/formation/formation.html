@@ -1,0 +1,9 @@
+<h3>Liste des formations</h3>
+<ul>
+  @for (f of formations; track f.id) {
+    <li>
+      <strong>{{ f.titre }}</strong> — {{ f.lieu }} — {{ f.date }}<br>
+      <em>Tags :</em> {{ f.tags.join(', ') }}
+    </li>
+  }
+</ul>

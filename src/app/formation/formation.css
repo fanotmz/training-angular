@@ -1,0 +1,9 @@
+li {
+  margin: 8px 0;
+  padding: 6px;
+  border-bottom: 1px solid #ddd;
+}
+
+strong {
+  color: #007acc;
+}
